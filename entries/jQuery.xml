@@ -205,7 +205,7 @@ $( "<div></div>", {
   }
 }).appendTo( "body" );
       </code></pre>
-      <p>The name <code>"class"</code> must be quoted in the object since it is a JavaScript reserved word, and <code>"className"</code> cannot be used since it refers to the DOM property, not the attribute. </p>
+      <p>Use the attribute name <code>class</code> rather than the DOM property name <code>className</code>.</p>
       <p>While the second argument is convenient, its flexibility can lead to unintended consequences (e.g. <code>$( "&lt;input&gt;", {size: "4"} )</code> calling the <code>.size()</code> method instead of setting the size attribute). The previous code block could thus be written instead as:</p>
 <pre><code>
 $( "<div></div>" )
